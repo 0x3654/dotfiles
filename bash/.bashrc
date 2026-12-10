@@ -1,5 +1,10 @@
 OS="$(uname -s)"
 
+# ── local env (tokens, machine-only variables) ───────────────────────────────
+# ~/.env is deployed from bash/.env of the dotfiles repo, which is gitignored
+# there: the repository is public. Template and variables: bash/.env.example
+[ -r "$HOME/.env" ] && . "$HOME/.env"
+
 # Ghostty shell integration (macOS only)
 if [[ "$OS" == "Darwin" ]] && [ -f /Applications/Ghostty.app/Contents/Resources/ghostty/shell-integration/bash/ghostty.bash ]; then
     . /Applications/Ghostty.app/Contents/Resources/ghostty/shell-integration/bash/ghostty.bash

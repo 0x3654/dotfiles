@@ -1,1 +1,6 @@
 .DS_Store
+# local env: tokens and machine-only variables — never committed, this repo is public
+# (bash/.env → ~/.env, template: bash/.env.example). A plan key leaked through here, 2026-12-10.
+.env
+*.env
+!*.env.example
