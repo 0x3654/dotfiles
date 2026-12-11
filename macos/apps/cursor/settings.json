@@ -1,5 +1,5 @@
 {
-    "workbench.colorTheme": "Monokai Pro Light",
+    "workbench.colorTheme": "Monokai Pro (Filter Ristretto)",
     "workbench.preferredDarkColorTheme": "Monokai Pro (Filter Ristretto)",
     "workbench.preferredLightColorTheme": "Monokai Pro Light",
     "workbench.preferredHighContrastLightColorTheme": "Monokai Pro (Filter Ristretto)",
@@ -11,7 +11,7 @@
     "files.autoSave": "afterDelay",
     "files.autoSaveWorkspaceFilesOnly": true,
     "files.associations": {
-        "*.yml": "ansible",
+        "*.yml": "ansible"
     },
     "markdown.preview.typographer": true,
     "remote.SSH.remotePlatform": {
@@ -27,7 +27,9 @@
     },
     "remote.autoForwardPortsSource": "hybrid",
     "containers.containers.label": "ContainerName",
-    "containers.containers.description": ["Status"],
+    "containers.containers.description": [
+        "Status"
+    ],
     "containers.containers.sortBy": "CreatedTime",
     "git.confirmSync": false,
     "git.ignoreRebaseWarning": true,
@@ -36,7 +38,9 @@
     "claudeCode.environmentVariables": [],
     "amp.url": "https://ampcode.com/",
     "amp.tab.enabled": true,
-    "cursor.cpp.disabledLanguages": ["plaintext"],
+    "cursor.cpp.disabledLanguages": [
+        "plaintext"
+    ],
     "ansibleVault.keyfile": "/Users/m/code/ansible/.vault",
     "redhat.telemetry.enabled": true,
     "explorer.confirmPasteNative": false,
@@ -47,29 +51,61 @@
         "((?:<!-- *)?(?:#|// @|//|./\\*+|<!--|--|\\* @|{!|{{!--|{{!) *TODO(?:\\s*\\([^)]+\\))?:?)((?!\\w)(?: *-->| *\\*/| *!}| *--}}| *}}|(?= *(?:[^:]//|/\\*+|<!--|@|--|{!|{{!--|{{!))|(?: +[^\\n@]*?)(?= *(?:[^:]//|/\\*+|<!--|@|--(?!>)|{!|{{!--|{{!))|(?: +[^@\\n]+)?))": {
             "filterFileRegex": ".*(?<!CHANGELOG.md)$",
             "decorations": [
-                {"overviewRulerColor": "#ffcc00", "backgroundColor": "#ffcc00", "color": "#1f1f1f", "fontWeight": "bold"},
-                {"backgroundColor": "#ffcc00", "color": "#1f1f1f"}
+                {
+                    "overviewRulerColor": "#ffcc00",
+                    "backgroundColor": "#ffcc00",
+                    "color": "#1f1f1f",
+                    "fontWeight": "bold"
+                },
+                {
+                    "backgroundColor": "#ffcc00",
+                    "color": "#1f1f1f"
+                }
             ]
         },
         "((?:<!-- *)?(?:#|// @|//|./\\*+|<!--|--|\\* @|{!|{{!--|{{!) *(?:FIXME|FIX|BUG|UGLY|DEBUG|HACK)(?:\\s*\\([^)]+\\))?:?)((?!\\w)(?: *-->| *\\*/| *!}| *--}}| *}}|(?= *(?:[^:]//|/\\*+|<!--|@|--|{!|{{!--|{{!))|(?: +[^\\n@]*?)(?= *(?:[^:]//|/\\*+|<!--|@|--(?!>)|{!|{{!--|{{!))|(?: +[^@\\n]+)?))": {
             "filterFileRegex": ".*(?<!CHANGELOG.md)$",
             "decorations": [
-                {"overviewRulerColor": "#cc0000", "backgroundColor": "#cc0000", "color": "#1f1f1f", "fontWeight": "bold"},
-                {"backgroundColor": "#cc0000", "color": "#1f1f1f"}
+                {
+                    "overviewRulerColor": "#cc0000",
+                    "backgroundColor": "#cc0000",
+                    "color": "#1f1f1f",
+                    "fontWeight": "bold"
+                },
+                {
+                    "backgroundColor": "#cc0000",
+                    "color": "#1f1f1f"
+                }
             ]
         },
         "((?:<!-- *)?(?:#|// @|//|./\\*+|<!--|--|\\* @|{!|{{!--|{{!) *(?:REVIEW|OPTIMIZE|TSC)(?:\\s*\\([^)]+\\))?:?)((?!\\w)(?: *-->| *\\*/| *!}| *--}}| *}}|(?= *(?:[^:]//|/\\*+|<!--|@|--|{!|{{!--|{{!))|(?: +[^\\n@]*?)(?= *(?:[^:]//|/\\*+|<!--|@|--(?!>)|{!|{{!--|{{!))|(?: +[^@\\n]+)?))": {
             "filterFileRegex": ".*(?<!CHANGELOG.md)$",
             "decorations": [
-                {"overviewRulerColor": "#00ccff", "backgroundColor": "#00ccff", "color": "#1f1f1f", "fontWeight": "bold"},
-                {"backgroundColor": "#00ccff", "color": "#1f1f1f"}
+                {
+                    "overviewRulerColor": "#00ccff",
+                    "backgroundColor": "#00ccff",
+                    "color": "#1f1f1f",
+                    "fontWeight": "bold"
+                },
+                {
+                    "backgroundColor": "#00ccff",
+                    "color": "#1f1f1f"
+                }
             ]
         },
         "((?:<!-- *)?(?:#|// @|//|./\\*+|<!--|--|\\* @|{!|{{!--|{{!) *(?:IDEA)(?:\\s*\\([^)]+\\))?:?)((?!\\w)(?: *-->| *\\*/| *!}| *--}}| *}}|(?= *(?:[^:]//|/\\*+|<!--|@|--|{!|{{!--|{{!))|(?: +[^\\n@]*?)(?= *(?:[^:]//|/\\*+|<!--|@|--(?!>)|{!|{{!--|{{!))|(?: +[^@\\n]+)?))": {
             "filterFileRegex": ".*(?<!CHANGELOG.md)$",
             "decorations": [
-                {"overviewRulerColor": "#cc00cc", "backgroundColor": "#cc00cc", "color": "#1f1f1f", "fontWeight": "bold"},
-                {"backgroundColor": "#cc00cc", "color": "#1f1f1f"}
+                {
+                    "overviewRulerColor": "#cc00cc",
+                    "backgroundColor": "#cc00cc",
+                    "color": "#1f1f1f",
+                    "fontWeight": "bold"
+                },
+                {
+                    "backgroundColor": "#cc00cc",
+                    "color": "#1f1f1f"
+                }
             ]
         }
     },
@@ -95,28 +131,28 @@
     "parallels-desktop.prlctl.path": "/usr/local/bin/prlctl",
     "parallels-desktop.git.path": "/opt/homebrew/bin/git",
     "parallels-desktop.devops-service.path": "/Users/m/.parallels-desktop-vscode/tools/prldevops",
-    "excalidraw.theme": "auto"
-,
-"zaiCursorLimit.refreshSec": 30,
-"zaiCursorLimit.redTintLight": "#C65353",
-"workbench.settings.applyToAllProfiles": [
-    "zaiCursorLimit.redTintLight"
-],
-"zaiCursorLimit.redTextLight": "#C65353",
-"zaiCursorLimit.redTintDark": "#C65353",
-"zaiCursorLimit.greenTintLight": "#206035",
-"claudeCode.archiveInactiveSessions": 0,
-"codesnap-plus.realLineNumbers": true,
-"codesnap-plus.showWindowTitle": true,
-"zaiCursorLimit.statusbarMetric": "5h",
-"settingsSync.ignoredExtensions": [],
-"markdown-preview-enhanced.codeBlockTheme": "auto.css",
-"markdown-preview-enhanced.previewTheme": "vscode.css",
-"markdown-preview-enhanced.alwaysShowBacklinksInPreview": true,
-"markdown-preview-enhanced.automaticallyShowPreviewOfMarkdownBeingEdited": true,
-"containers.containerClient": "com.microsoft.visualstudio.containers.docker",
-"containers.orchestratorClient": "com.microsoft.visualstudio.orchestrators.dockercompose",
-"cursor.composer.codeBlockWordWrap": true,
-  "extensions.autoUpdate": false,
-"extensions.autoCheckUpdates": false
+    "excalidraw.theme": "auto",
+    "zaiCursorLimit.refreshSec": 30,
+    "zaiCursorLimit.redTintLight": "#C65353",
+    "workbench.settings.applyToAllProfiles": [
+        "zaiCursorLimit.redTintLight"
+    ],
+    "zaiCursorLimit.redTextLight": "#C65353",
+    "zaiCursorLimit.redTintDark": "#C65353",
+    "zaiCursorLimit.greenTintLight": "#206035",
+    "claudeCode.archiveInactiveSessions": 0,
+    "codesnap-plus.realLineNumbers": true,
+    "codesnap-plus.showWindowTitle": true,
+    "zaiCursorLimit.statusbarMetric": "5h",
+    "settingsSync.ignoredExtensions": [],
+    "markdown-preview-enhanced.codeBlockTheme": "auto.css",
+    "markdown-preview-enhanced.previewTheme": "vscode.css",
+    "markdown-preview-enhanced.alwaysShowBacklinksInPreview": true,
+    "markdown-preview-enhanced.automaticallyShowPreviewOfMarkdownBeingEdited": true,
+    "containers.containerClient": "com.microsoft.visualstudio.containers.docker",
+    "containers.orchestratorClient": "com.microsoft.visualstudio.orchestrators.dockercompose",
+    "cursor.composer.codeBlockWordWrap": true,
+    "extensions.autoUpdate": false,
+    "extensions.autoCheckUpdates": false,
+    "workbench.iconTheme": "Monokai Icons"
 }
