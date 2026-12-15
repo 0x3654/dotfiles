@@ -25,18 +25,11 @@ function tp () {
         google.ru -c red \
         google.ge -c red \
         google.com -c light-red \
-        remote.opti-com.ru -c green \
-        access.opti-com.ru -c light-green \
-        tabel.hd555.info -c green \
-        dev-1c-03 -c yellow \
-        dev-1c-02 -c yellow \
-        dev-1c-06 -c light-yellow \
         es.0x3654.com -c magenta \
         ru2.0x3654.com -c magenta \
         ae.0x3654.com -c magenta \
         ae2.0x3654.com -c magenta \
-        us.0x3654.com -c magenta \
-        us2.0x3654.com -c magenta;
+        nl.0x3654.com -c magenta;
 }
 function tpl () {
     gping -n 2 -b 15 --clear \
